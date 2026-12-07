@@ -13,6 +13,9 @@ const langs = [
 	{ ...loadGrammar('fstar.tmLanguage.json'), name: 'fstar', aliases: ['fst', 'fsti', 'f*'] },
 	{ ...loadGrammar('pulse.tmLanguage.json'), name: 'pulse', aliases: [] },
 	{ ...loadGrammar('dafny.tmLanguage.json'), name: 'dafny', aliases: ['dfy'] },
+	// Shiki's bundled Lean 4 grammar, minus its includes of source.lean4.markdown (not bundled),
+	// which otherwise break comment highlighting.
+	{ ...loadGrammar('lean4.tmLanguage.json'), name: 'lean', aliases: ['lean4'] },
 ];
 
 // https://astro.build/config
